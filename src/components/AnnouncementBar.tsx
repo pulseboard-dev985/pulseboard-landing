@@ -1,7 +1,7 @@
 import { useEffect, useState } from 'react'
 
 export default function AnnouncementBar() {
-  const [visible, setVisible] = useState(false)
+  const [visible, setVisible] = useState(true)
 
   useEffect(() => {
     // Wait for the campaign config before showing the bar

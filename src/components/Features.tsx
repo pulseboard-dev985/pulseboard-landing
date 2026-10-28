@@ -23,7 +23,7 @@ export default function Features() {
       <div className="feature-grid">
         {features.map((f) => (
           <article key={f.title} className="feature-card">
-            <img src={f.image} alt="" />
+            <img src={f.image} alt="" width={800} height={533} loading="lazy" />
             <h3>{f.title}</h3>
             <p>{f.text}</p>
           </article>

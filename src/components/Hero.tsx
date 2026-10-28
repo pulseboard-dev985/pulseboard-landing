@@ -18,7 +18,13 @@ export default function Hero() {
         </div>
       </div>
       <div className="hero-media">
-        <img src="/images/hero-dashboard.jpg" alt="Pulseboard dashboard preview" loading="lazy" />
+        <img
+          src="/images/hero-dashboard.jpg"
+          alt="Pulseboard dashboard preview"
+          width={1200}
+          height={750}
+          fetchPriority="high"
+        />
       </div>
     </section>
   )
