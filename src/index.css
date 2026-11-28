@@ -253,3 +253,15 @@ a {
   color: #fff;
   font: inherit;
 }
+.promo-strip {
+  min-height: 208px;
+}
+@media (min-width: 960px) {
+  .promo-strip {
+    min-height: 128px;
+  }
+
+}
+.testimonial img{
+  height: auto;
+}

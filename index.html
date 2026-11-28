@@ -8,10 +8,11 @@
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;800&display=optional" />
-    <script src="/vendor/chat-widget.js"></script>
   </head>
   <body>
     <div id="root"></div>
+    <button class="chat-launcher"
+    onclick="import('/vendor/chat-widget.js').then(() => __pbChat.open())">Chat with us</button>
     <script type="module" src="/src/main.tsx"></script>
   </body>
 </html>

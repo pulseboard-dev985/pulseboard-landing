@@ -9,7 +9,7 @@ export default function PromoStrip() {
     return () => window.clearTimeout(id)
   }, [])
 
-  if (!promo) return null
+  if (!promo) return <div className="promo-strip" />
 
   return (
     <div className="promo-strip">
